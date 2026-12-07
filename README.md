@@ -1,5 +1,4 @@
 <!-- mcp-name: io.github.CSOAI-ORG/meok-uae-rta-transport-mcp -->
-[![MCP Scorecard: 84/100](https://img.shields.io/badge/proofof.ai-84%2F100-5b21b6)](https://proofof.ai/scorecard/meok-uae-rta-transport-mcp.html)
 
 # meok-uae-rta-transport-mcp
 
@@ -75,7 +74,6 @@ pip install meok-uae-rta-transport-mcp
 ## Licence
 
 MIT — see `LICENSE`. The free Starter tier of the hosted SaaS provides additional regulatory lookups + automated weekly fleet audits.
-
 
 <!-- GEO-FOOTER:v1 -->
 
